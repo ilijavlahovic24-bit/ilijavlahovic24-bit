@@ -27,7 +27,7 @@ linkedin  : https://www.linkedin.com/in/ilija-vlahovic-ba9946201
 
 Currently:
 - Making a full functional drone from scratch with STM32 microcontroller
-- Adding Raft Consensus and Jepsen testing to GraphStream
+- Adding Jepsen testing to GraphStream
 - Building Usage metering & billing platform
 - Building Science paper editing and publishing platform
 ---
