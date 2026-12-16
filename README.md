@@ -8,7 +8,7 @@
 </pre>
 
 ```
-ilija@etf-belgrade
+
 -------------------
 name      : Ilija Vlahović
 role      : CS student, Faculty of Electrical Engineering, Belgrade
